@@ -167,6 +167,7 @@ document.querySelector('#app').innerHTML = `
       <a href="#/references" data-nav="references">References</a>
     </nav>
     <div class="progress" title="Lessons completed (quiz taken)"><span class="progress-bar"><i></i></span><span class="progress-text"></span></div>
+    <div class="top-social">${socialLinks('icon-btn social-icon')}</div>
     <button class="theme-btn icon-btn" type="button" aria-label="Switch between light and dark theme">${icon('theme')}</button>
   </header>
   <div class="layout">
