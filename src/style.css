@@ -342,7 +342,14 @@ main { min-width: 0; overflow: hidden; outline: none; }
 .ic-brand { width: 15px; height: 15px; fill: currentColor; flex: none; }
 /* icon-only profile buttons in the top bar */
 .top-social { display: flex; gap: 6px; padding-right: 12px; margin-right: -2px; border-right: 1px solid var(--line); }
-.social-icon span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.social-link .sh { display: none; } /* footer and lesson list show the network name */
+.social-icon .sn { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.social-icon .sh { display: none; }
+@media (min-width: 1280px) { /* wide screens have room to show the handle beside the icon */
+  .social-icon { display: inline-flex; align-items: center; gap: 7px; width: auto; padding: 0 11px; }
+  .social-icon .sh { display: inline; font-size: 13px; font-weight: 600; letter-spacing: -0.01em; }
+}
+.social-icon { text-decoration: none; }
 .social-icon .ic-brand { width: 16px; height: 16px; }
 .social-icon:hover { transform: translateY(-1px); }
 .side-author { display: flex; flex-direction: column; gap: 8px; margin: 18px 4px 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); }
