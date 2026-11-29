@@ -142,6 +142,15 @@ const ICON = {
   shield: '<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/>',
 };
 const icon = (name, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON[name]}</svg>`;
+
+// the author's profiles; rel="me" marks them as belonging to the site's author
+const AUTHOR = 'Kishan Baranwal';
+const SOCIAL = [
+  ['LinkedIn', 'https://www.linkedin.com/in/kishanbaranwal70/', '<path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/>'],
+  ['X', 'https://x.com/kishanbaranwal4', '<path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.59-6.64 7.59H.47l8.6-9.83L0 1.15h7.59l5.25 6.93zm-1.29 19.5h2.04L6.49 3.24H4.3z"/>'],
+];
+const socialLinks = (cls) => SOCIAL.map(([name, href, path]) =>
+  `<a class="${cls}" href="${href}" target="_blank" rel="me noopener noreferrer" aria-label="${AUTHOR} on ${name}" title="${AUTHOR} on ${name}"><svg class="ic-brand" viewBox="0 0 24 24" aria-hidden="true">${path}</svg><span>${name}</span></a>`).join('');
 const ext = (href, inner, cls = '') => `<a class="${cls}" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${inner}</a>`;
 
 document.querySelector('#app').innerHTML = `
@@ -166,6 +175,7 @@ document.querySelector('#app').innerHTML = `
       <div class="side-links"><a href="#/glossary">${icon('book')}Glossary</a><a href="#/references">${icon('link')}References</a></div>
       <div class="side-list"></div>
       <p class="side-empty" hidden>No lessons match.</p>
+      <div class="side-author"><span>Created by <b>${AUTHOR}</b></span><div class="social">${socialLinks('social-link')}</div></div>
     </nav>
     <main id="main" tabindex="-1"></main>
   </div>
@@ -492,6 +502,7 @@ function showHome() {
 
 const footer = () => `
   <footer class="foot">
+    <div class="foot-author"><span>Created by <b>${AUTHOR}</b></span><div class="social">${socialLinks('social-link')}</div></div>
     <nav aria-label="Footer"><a href="#/">Course</a><a href="#/glossary">Glossary</a><a href="#/references">References</a></nav>
     <span>Facts and links checked ${CHECKED}. Progress is stored only in this browser.</span>
     <button type="button" class="link-btn reset-progress">Reset progress</button>
