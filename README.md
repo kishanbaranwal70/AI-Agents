@@ -88,6 +88,10 @@ The site is a static build deployed on [Vercel](https://vercel.com). Vercel dete
 
 Corrections, clearer explanations and new lessons are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how lessons are written, the accuracy rules and what the checks enforce.
 
+## Author
+
+Created by **Kishan Baranwal** — [LinkedIn](https://www.linkedin.com/in/kishanbaranwal70/) · [X](https://x.com/kishanbaranwal4)
+
 ## License
 
 - Code: [MIT](LICENSE)

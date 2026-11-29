@@ -333,6 +333,17 @@ main { min-width: 0; overflow: hidden; outline: none; }
 .foot nav a:hover { color: var(--accent); }
 .foot .link-btn { margin-left: auto; }
 
+/* author credit and profile links */
+.foot-author { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; flex-basis: 100%; padding-bottom: 6px; color: var(--ink-2); font-size: 14px; }
+.foot-author b { color: var(--ink); }
+.social { display: inline-flex; gap: 8px; }
+.social-link { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--sheet); font-size: 13px; font-weight: 600; color: var(--ink-2); text-decoration: none; box-shadow: var(--sh-sm); transition: color 0.15s, border-color 0.15s, transform 0.15s var(--ease-out); }
+.social-link:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-2px); }
+.ic-brand { width: 15px; height: 15px; fill: currentColor; flex: none; }
+.side-author { display: flex; flex-direction: column; gap: 8px; margin: 18px 4px 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); }
+.side-author b { color: var(--ink-2); }
+.side-author .social-link { padding: 5px 10px; font-size: 12px; }
+
 .page-head { padding-block: 56px 28px; }
 .page-head p { max-width: 70ch; }
 .page-search { position: relative; display: flex; align-items: center; max-width: 440px; margin-top: 22px; }
