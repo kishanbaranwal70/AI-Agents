@@ -1,4 +1,16 @@
+# dependencies and build output
 node_modules
 dist
-.vercel
+
+# local environment and Vercel link
 .env*
+.vercel
+
+# editor and OS files
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# Jupyter
+.ipynb_checkpoints

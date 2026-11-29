@@ -1,8 +1,15 @@
 {
   "name": "ai-agents-course",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "description": "An interactive course on how LLMs and AI agents work: 22 lessons of animated, step-through diagrams with questions, quizzes and cited sources.",
+  "keywords": ["ai-agents", "llm", "mcp", "rag", "education", "interactive", "vite"],
+  "homepage": "https://ai-agents-course-sage.vercel.app",
+  "repository": { "type": "git", "url": "git+https://github.com/kishanbaranwal70/AI-Agents.git" },
+  "license": "MIT",
+  "author": "Kishan Baranwal",
   "type": "module",
+  "engines": { "node": ">=18" },
   "scripts": {
     "dev": "vite",
     "test": "node scripts/check.js",

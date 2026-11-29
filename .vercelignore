@@ -1,3 +1,7 @@
+# keep local secrets, dependencies and non-site files out of Vercel uploads
 .env*
 node_modules
 dist
+docs
+*.ipynb
+.ipynb_checkpoints
