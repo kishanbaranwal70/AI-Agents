@@ -340,6 +340,11 @@ main { min-width: 0; overflow: hidden; outline: none; }
 .social-link { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--sheet); font-size: 13px; font-weight: 600; color: var(--ink-2); text-decoration: none; box-shadow: var(--sh-sm); transition: color 0.15s, border-color 0.15s, transform 0.15s var(--ease-out); }
 .social-link:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-2px); }
 .ic-brand { width: 15px; height: 15px; fill: currentColor; flex: none; }
+/* icon-only profile buttons in the top bar */
+.top-social { display: flex; gap: 6px; padding-right: 12px; margin-right: -2px; border-right: 1px solid var(--line); }
+.social-icon span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.social-icon .ic-brand { width: 16px; height: 16px; }
+.social-icon:hover { transform: translateY(-1px); }
 .side-author { display: flex; flex-direction: column; gap: 8px; margin: 18px 4px 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); }
 .side-author b { color: var(--ink-2); }
 .side-author .social-link { padding: 5px 10px; font-size: 12px; }
@@ -682,6 +687,7 @@ main { min-width: 0; overflow: hidden; outline: none; }
   .hint, .side-search kbd { display: none; } /* keyboard hints mean nothing on touch screens */
 }
 @media (max-width: 560px) {
+  .top-social { display: none; } /* phones: the footer and lesson list still carry the links */
   .menu-label { display: none; }
   .menu-btn { width: 38px; padding: 0; justify-content: center; }
 }
